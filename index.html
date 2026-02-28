@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>🌾 Agri AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌾 Agri AI Assistant</h1>
+    <p class="subtitle">Smart Agricultural Query System Powered by AI</p>
+
+    <form method="POST">
+        <input type="text" name="query" placeholder="Ask your agriculture question..." required>
+        <button type="submit">Ask AI</button>
+    </form>
+
+    {% if answer %}
+    <div class="answer-box">
+        <h3>AI Response:</h3>
+        <p>{{ answer }}</p>
+    </div>
+    {% endif %}
+</div>
+
+</body>
+</html>
